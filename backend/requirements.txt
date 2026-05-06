@@ -1,0 +1,64 @@
+# ──────────────────────────────────────────
+#  EduPredict AI — Backend Dependencies
+# ──────────────────────────────────────────
+
+# FastAPI core
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+pydantic==2.7.1
+pydantic-settings==2.3.0
+
+# Database
+sqlalchemy==2.0.30
+asyncpg==0.29.0
+alembic==1.13.1
+psycopg2-binary==2.9.9
+
+# Redis
+redis==5.0.4
+aioredis==2.0.1
+
+# ──────────────────────────────────────────
+#  Machine Learning Core
+# ──────────────────────────────────────────
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.0
+scikit-learn==1.5.0
+joblib==1.4.2
+
+# Ensemble & Boosting Models
+xgboost==2.0.3
+lightgbm==4.3.0
+
+# ML pipeline & preprocessing
+imbalanced-learn==0.12.3
+feature-engine==1.8.1
+optuna==3.6.1            # Hyperparameter optimization
+
+# Evaluation & Visualization
+matplotlib==3.9.0
+seaborn==0.13.2
+plotly==5.22.0
+
+# Data & File handling
+openpyxl==3.1.4
+xlrd==2.0.1
+python-dotenv==1.0.1
+
+# HTTP & Async
+httpx==0.27.0
+aiofiles==23.2.1
+
+# Logging & Monitoring
+loguru==0.7.2
+prometheus-fastapi-instrumentator==7.0.0
+
+# Utilities
+pytz==2024.1
+python-dateutil==2.9.0
+faker==25.3.0             # Synthetic data generation
+ujson==5.10.0
